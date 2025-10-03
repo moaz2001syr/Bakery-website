@@ -1,0 +1,308 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar {
+    padding-right: 200px;
+    width: 100%;
+    height: 75px;
+    line-height: 75px;
+    padding: 0px 100px;
+    position: fixed;
+}
+
+.navbar .logo {
+    font-size: 30px;
+    float: left;
+    color: white;
+
+}
+
+.navbar ul {
+    float: right;
+}
+
+.navbar li {
+    display: inline-block;
+    list-style-type: none;
+    
+}
+
+.li-contact{
+    margin-right: 200px;
+}
+
+.navbar a {
+    font-size: 18px;
+    padding: 0px 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar img {
+    width: 200px;
+    padding: 25px 20px;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.welcome {
+    font-family: "Alegreya Sans";
+    position: absolute;
+    font-size: 22px;
+    top: 35%;
+    left: 46%;
+    color: white;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.hero h1 {
+    font-family: "Alegreya";
+    position: absolute;
+    font-size: 70px;
+    top: 38%;
+    left: 38%;
+    color: white;
+    text-align: center;
+}
+
+.We-are-the-biggest{
+    font-family: "Alegreya Sans";
+    position: absolute;
+    font-size: 24px;
+    top: 55%;
+    left: 30%;
+    color: white;
+    text-align: center; 
+    line-height: 1.86em;
+}
+.btn{
+    position: absolute;
+    top: 75%;
+    left: 46%;
+}
+.contact_us{
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    color:#fff !important;
+    background-color: rgba(0, 0, 0, 0);;
+    border: solid 2px #fff;
+    width: 130px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+.learn-more{
+    position: absolute;
+    top: 75%;
+    left: 41%;
+    color:#fff !important;
+    background-color: #8e7754;
+    width: 130px;
+    height: 60px;
+    border-radius: 6px;
+}
+
+/* WHO WE ARE? */
+
+.left-cul, .right-cul {
+    display: inline-block;
+    vertical-align: top;  
+}
+
+.left-cul img {
+    width: 550px;
+    padding-left: 350px;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.right-cul {
+    padding-top: 140px;
+    padding-left: 100px;
+    width: 40%;
+}
+
+.right-cul p {
+    display: inline-block;
+    font-size: 16px;
+    color: #686868;
+}
+
+.right-cu div i{
+    display: inline-block;
+}
+
+.icon-line i{
+    padding-right: 5px;
+}
+
+/* OUR LOCATION */
+
+#Our-Location{
+    background-color: #f8f8f8;
+
+}
+
+.left-cul2 , .right-cul2{
+    display: inline-block;
+    vertical-align: top;
+}
+
+.right-cul2 img{
+    width: 550px;
+    padding-left: 50px;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.left-cul2 {
+    padding-top: 180px;
+    padding-left: 350px;
+    width: 600px;
+}
+
+.left-cul2 h2 {
+    font-size: 30px;
+}
+
+.left-cul2 p {
+    font-size: 16px;
+    color: #686868;
+}
+
+/* OUR BAKING */
+
+#our-Baking{
+    text-align: center;
+    padding: 100px 0;
+}
+#our-Baking p{
+    color: #686868;
+}
+
+.out-baking-content{
+    width: 80%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+.Ticket{
+    width: 400px;
+    text-align: center;
+    float: left;
+    width: 30%;
+    align-items: center;
+    padding: 1.666%;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.Ticket img{
+    width: 80%
+}
+
+/* Contact Information */
+
+#Contact-Information{
+    background-color: #f8f8f8;
+    text-align: center;
+    padding-bottom: 75px;
+}
+
+.CI-content{
+    float: left;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.left-cul3{
+    padding-top: 100px;
+    padding-left: 350px;
+    width: 600px;
+    text-align: left;
+
+}
+
+.right-cul3{
+padding-top: 100px;
+padding-left: 50px;
+}
+
+.right-cul3 img{
+    width: 550px;
+    height: 500px;
+}
+
+.left-cul3 div i{
+    display: inline-block;
+    padding-right: 20px;
+}
+
+.left-cul3 p{
+    display: inline-block;
+    color: #686868;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #403d38;
+    padding: 10px 0 50px 0;
+}
+
+.content{
+    padding-top: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    float: left;
+    color: #969696;
+}
+div > h3 {
+    color: white;
+}
+
+.first-side{
+    padding-left: 350px;
+}
+
+.clear-fix{
+    clear: both;
+}
+
+hr{
+    border-block-color: #969696;
+}
+
+/* LOGO-SECTION */
+
+.LOGO-section{
+    padding: 50px 0;
+    background-color: #353330;
+    text-align: center;
+    color: #777;
+}
+
+
+
